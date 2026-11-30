@@ -21,6 +21,9 @@
       href: /#mentors
     - name: Collaborators
       href: /#collaborators
+    - name: NewsletterSubscribe
+      href: https://eepurl.com/X505KVb683
+      absolute: true
 - name: AboutUs
   items:
     - name: PrivacyPolicyTitle
