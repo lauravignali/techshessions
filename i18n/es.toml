@@ -95,7 +95,7 @@ other = 'Recopilamos información para mejorar nuestros servicios. Esta página 
 [OrganizerIdentification]
 other = "Identificación de la organización"
 [OrganizerIdentificationDesc]
-other = 'Fundación Extrema, dueño del sitio web <a href="http://techshessions.com">http://techshessions.com</a> (en adelante Tech SHEssions), con sede en Paseo de la Ermita del Santo, 40, Local 1, 28010 Madrid; y CIF G86410040. Cualquier incidencia debe ser dirigida a la dirección: <a href="mailto:info@techshessions.com">info@techshessions.com</a>.'
+other = 'Fundación Extrema, dueño del sitio web <a href="http://techshessions.com">http://techshessions.com</a> (en adelante Tech SHEssions), con sede en Paseo de la Ermita del Santo, 40, Local 1, 28010 Madrid; y CIF G86410040. Cualquier incidencia debe ser dirigida a la dirección: <a href="mailto:techshessions@commit-conf.com">techshessions@commit-conf.com</a>.'
 [InfoWeCollect]
 other = 'Información que recopilamos'
 [InfoWeCollectDesc]
